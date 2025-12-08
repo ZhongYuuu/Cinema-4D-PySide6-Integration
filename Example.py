@@ -3,9 +3,9 @@
 import sys
 import c4d
 import os
-os.add_dll_directory("YOUR C4D INSTALL PATH/resource/modules/python/libs/python39.win64.framework/dlls")
+os.add_dll_directory("YOUR C4D INSTALL PATH")
 
-c4d_py_path = r'YOUR CUSTOM PATH'
+c4d_py_path = "YOUR CUSTOM PATH"
 sys.path.append(c4d_py_path)
 
 from PySide6 import QtWidgets, QtGui, QtCore

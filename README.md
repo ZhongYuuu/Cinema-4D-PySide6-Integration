@@ -52,10 +52,11 @@ Open [`Example.py`](Example.py) and update the following paths:
 **Replace Cinema 4D installation path:**
 ```python
 # Find this line and update with your Cinema 4D installation path
-"YOUR C4D INSTALL PATH/resource/modules/python/libs/python39.win64.framework/dlls"
+os.add_dll_directory("YOUR C4D INSTALL PATH")
 
 # Example:
-"C:/Program Files/Maxon Cinema 4D R25/resource/modules/python/libs/python39.win64.framework/dlls"
+os.add_dll_directory("C:/Program Files/Maxon Cinema 4D R25/resource/modules/python/libs/python39.win64.framework/dlls")
+os.add_dll_directory("C:/Program Files/Maxon Cinema 4D 2024/resource/modules/python/libs/win64/dlls")
 ```
 
 **Replace custom PySide6 path:**
